@@ -1,0 +1,8 @@
+{
+  "name": "介護申し送りアシスタント (Care Handover Assistant)",
+  "description": "A tool to help home-visit care staff organize handover notes received verbally or by phone. It uses AI to structure the notes into a standardized format.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
